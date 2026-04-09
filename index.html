@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- head
+
+        Purpose:
+        - Title used here shows up in the browser tab
+        - Link to the favicon (small image that appears in the browser tab)
+        - Link to the CSS file (used to style the webpage)
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) (favicon)
+        - [ ] Any time after
+        -->
+        <title>Code & Conquer</title>
+        <style>
+
+            
+            /* Style rules go here. */
+        </style>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="icon" href="img/Beautiful_Ball.png">
+    </head>
+    
+    <body>
+    
+        <!-- navbar [PLACEHOLDER] [ADDED IN UNIT 4] -->
+        <div class="navbar">
+            <ul>
+                <li><a href="#about">About the Event</a></li>
+                <li><a href="#event">Event Schedule</a></li>
+                <li><a href="#links">Links</a></li>
+                <li><a href="#itinerary">Itinerary</a></li>
+                <li><button id="theme-button">Toggle Dark Mode</button></li>
+                <li><button id="motion-button">Reduce Motion</button></li>
+            </ul>
+            
+        </div>
+
+        <!-- headings
+
+        Purpose:
+        - Main header section of the webpage
+        - Contains the title, subtitle, image, and key buttons for the webpage
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 3 (REQUIRED FEATURE) 
+        - [ ] Project 4 (REQUIRED FEATURE) 
+        - [ ] Any time after
+        -->
+        
+
+        <div class="header-container" role="banner">
+            <div class="header-item">
+                <img id="header-img" src="img/Beautiful_Ball.png" alt="Code & Conquer Logo">
+                <!-- <h1 class="title-h1">CODE & CONQUER</h1> -->
+                <!-- <h2>Time Management For Tech Savvy Moms</h2>
+                <p>Empowering moms in tech to stay organized, focused, and confident.</p>  -->
+                <!-- <button class="header-button" type="button">Itinerary</button> -->
+                <!-- <button class="header-button" type="button">Sign Up</button> -->
+            </div>
+             <div class="header-item">
+                <h1 class="title-h1">CODE & CONQUER</h1>
+                <h2>Time Management For Tech Savvy Moms</h2>
+                <p>Empowering moms in tech to stay organized, focused, and confident.</p>
+                <button class="header-button" type="button">Itinerary</button>
+                <button class="header-button" type="button">Sign Up</button>
+            </div>
+        </div>
+        <hr/>
+        <!-- about
+
+        Purpose:
+        - Section for general info about the event
+        - Contains a video, description, and key points about the event
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        <div class="about-event">
+            <h2 id="about">About the Event</h2>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/RiI1NkaDXlQ?si=7bc5PQ9QgGjJ-jgj" 
+                title="Tips For Effeective Time Management" frameborder="1" allow="accelerometer; autoplay; clipboard-write; 
+                encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen></iframe>
+            <p>Learning to program is hard. Learning to program while being a mom can feel
+                like you are living two lives at once. Managing a home while at the same
+                time trying to break into the fast-paced world of tech can prove to be quite
+                the challenge.
+                <br /><br />
+                Code & Conquer was created as a way to balance both. This event is all about
+                giving practical tools to organize time, stay focused, and feel confident 
+                on this new journey. Whether you are in school, bootcamp, self-taught, or just exploring, 
+                you will walk away with strategies, connections, and the motivation to keep going. 
+            </p>
+
+        </div>
+        
+        <div class="expectations">
+            <h2 id="itinerary">Event Schedule</h2>
+            <h4>Here's a look at the day:</h4>
+            <ul>
+                <li>
+                <b>9:00 AM – Arrival & Welcome:</b>
+                <i>Check in, grab some coffee, and ease into a calm, welcoming space designed just for you. Meet other attendees and set your intentions for the day.</i>
+                </li>
+                <li>
+                <b>9:30 AM – Mindset Reset:</b>
+                <i>Shift your focus from daily chaos to personal growth. A short mindfulness session to center yourself and set the tone.</i>
+                </li>
+                <li>
+                <b>10:00 AM – Time Management for Moms in Tech:</b>
+                <i>Discover practical scheduling tools, time-blocking strategies, and digital resources to help you juggle tech learning and life.</i>
+                </li>
+                <li>
+                <b>11:30 AM – Group Activity: Build Your Week:</b>
+                <i>Apply what you’ve learned by mapping out a real schedule. Share insights and challenges with your table group.</i>
+                </li>
+                <li>
+                <b>12:30 PM – Lunch & Connection Time:</b>
+                <i>Enjoy a delicious lunch while building meaningful connections with fellow attendees.</i>
+                </li>
+                <li>
+                <b>1:30 PM – Inspiration Panel:</b>
+                <i>Hear real stories from moms in tech — the wins, the setbacks, and how they keep going. Q&A included!</i>
+                </li>
+                <li>
+                <b>2:30 PM – Action Plan Workshop:</b>
+                <i>Set realistic goals for the next 30 days, define your focus areas, and partner up for accountability.</i>
+                </li>
+                <li>
+                <b>3:30 PM – Wrap-Up & Closing Remarks:</b>
+                <i>Celebrate your progress, reflect on your journey, and walk away recharged and ready to code & conquer.</i>
+                </li>
+            </ul>
+        </div>
+
+        <!-- schedule
+
+        Purpose:
+        - Section for specific info about the event's schedule
+        - Contains images and descriptions of each activity
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        
+        <h2 id="event"> What To Expect </h2>
+        <div class="event-container" >
+            <div class="event-item">
+                <img src="img/Robot_Team.png" alt="A picture of two floating robots smilig and giving high fives" 
+                    width="150" height="100"/>
+                <h3>Settle In and Shift Focus</h3>
+                <p>
+                    This opening session is designed to help you decompress from your daily 
+                    responsibilities and ease into a mindset of learning and self-focus. 
+                    Enjoy a calm and welcoming enviroment where you can settle in, connect with
+                    fellow attendees, and shift your attention away from life's distractions. 
+                </p>     
+            </div>
+            <div class="event-item"> 
+                <img alt="Image description" src="/img/Level_Up.png" width="200" height="150"/>
+                <h3>Learn and Level Up</h3>
+                <p>
+                    Once you are settled in, it's time to dive into the good stuff. Here, you will
+                    learn powerful practical strategies that will help you manage your time, stay organized, 
+                    and use tech tools that make life easier. Whether these tools are new to you or you are 
+                    just looking to refresh your memories, these sessions will equip you with what you need
+                    to thrive a mom learning tech. 
+                </p>
+            </div>
+            <div class="event-item">
+                <img alt="Image description" src="/img/engage.png"
+                    width="150" height="100"/>
+                <h3>Apply & Engage</h3>
+                <p>
+                    Now it is time to take what you learned and put it into action. In these hands-on, 
+                    interactive sessions, you will build your weekly schedule, hear strategies from other 
+                    moms, and start your newly found insight into action. This is a space for learning, laughing, 
+                    feeling less alone, and engage with others who are walking a similar journey.
+                </p>
+            </div>
+            <div class="event-item">
+                <img alt="Image description" src="/img/ConnectandCommit.png"
+                    width="250" height="200"/>
+                <h3>Connect and Commit</h3>
+                <p>
+                    We will close the day with intention. You will reflect on what you have learned, set real 
+                    goals for the next 30 days, and match up with accountability partners to keep you on track. 
+                    This is optional, but encouraged. The event will end with resources, gratitude, and 
+                    your next steps. The goal is to leave feeling seen, supported, and ready to move with confidence.
+                </p>
+            </div>
+        </div>
+        
+
+        <!-- rsvp [PLACEHOLDER] [ADDED IN UNIT 6] 
+            Purpose:
+            - Section for users to sign up for the event
+            - Contains a form for users to input their information, 
+            and a list of other users who have signed up
+
+            When To Modify:
+            - [ ] Project 6 (REQUIRED FEATURE) 
+            - [ ] Project 6 (STRETCH FEATURE) 
+            - [ ] Any time after 
+        -->
+        <div id="rsvp">
+            <h2>RSVP</h2>
+            <p id="rsvp-count">⭐ 5 people have RSVP'd to this event!</p>
+
+            <div class="rsvp-container">
+                <div class="rsvp-para1">
+                    <p>🚀 Ready to unlock your full potential?</p>
+                    <p>
+                        Imagine walking into a space designed just for you — a tech-savvy woman, a creative thinker, a lifelong learner, a mother juggling a million things, but still carving time to grow. This isn’t just another event. It’s a moment to exhale, reset, and reconnect with your goals, your passions, and a community that sees you.
+                    </p>
+
+                    <p>
+                        This event is about more than just tech. It's about the courage to keep going, the creativity to think differently, and the community that reminds you you're not alone. Through shared stories, real conversations, and collaborative moments, you'll walk away feeling recharged and re-inspired.
+                    </p>
+
+                    <p>
+                        Let this RSVP be more than a sign-up — let it be a declaration:  
+                        <em>“I'm showing up for myself, for my dreams, and for what's next.”</em>
+                    </p>
+                </div>
+
+                <div class="rsvp-participants">
+                    <p class="attendees">Confimed Attending</p>
+                    <p>🎟️ Ariel E. - Curious coder diving into the world of tech wonders 🌊</p>
+                    <p>🎟️ Belle B. - Book-smart developer building beautiful experiences 📚</p>
+                    <p>🎟️ Anna K. - Bold collaborator sparking warm connections in cold code ❄️</p>
+                    <p>🎟️ Elsa O. - Cool-headed debugger freezing bugs in their tracks 🧊</p>
+                    <p>🎟️ Tiana N. - Visionary entrepreneur turning ideas into gold 💼</p>
+                </div>
+            </div>
+
+            <div class="rsvp-para2">
+                <p>
+                    Whether you're curious like <strong>Ariel</strong>, exploring new depths in the world of coding...  
+                    Or analytical like <strong>Belle</strong>, always seeking knowledge and asking “why”...  
+                    Or brave like <strong>Anna</strong>, trying new things even when it’s scary...  
+                    Or visionary like <strong>Elsa</strong>, turning ideas into impact...  
+                    Or determined like <strong>Tiana</strong>, balancing ambition with family and heart — you belong here.
+                </p>
+                <p>
+                    ✨ Space is limited. RSVP below and join us for a day of growth, connection, and celebration — because your journey matters, and it's time to code & conquer.
+                </p>
+            </div>
+
+            <!--- Sign RSVP Form --->
+            <div class="form-container">
+                <form id="rsvp-form" title="rsvp-form">
+                    <!-- form inputs go here -->
+                     <label for="rsvp-name">Name:</label>
+                     <input type="text" id="rsvp-name" name="rsvp-name" />
+                     
+                    <label for="rsvp-email">Email:</label>
+                    <input type="email" id="rsvp-email" name="rsvp-email" />
+
+                    <label for="rsvp-role">Your Role:</label>
+                    <input type="text" id="rsvp-role" name="rsvp-role" /> 
+                </form>
+                <!-- Submit button -->
+                <button id="rsvp-button">Submit RSVP</button>
+                    
+            </div>      
+        </div>
+
+
+        <!-- success modal [PLACEHOLDER] [ADDED IN UNIT 9] --> 
+        <div id="success-modal" class="modal">
+            <div class="modal-container">
+                <div id="modal-item">
+                    <p id="modal-text"> 
+                        You're in! We cannot wait to meet you and conquer the code together.
+                    </p>
+                    <button id="close-modal" class="close-modal">Close</button>
+                </div>
+                <div id="modal-item">
+                    <img src="/img/Hooray_Up.png" alt="Cheering Robot" id="modal-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- links
+
+        Purpose:
+        - Links to other resources related to the event
+
+        When To Modify:
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        
+        <h2 id="links">Links</h2>
+
+        <p class="disclaimer">
+            Although this event is fictional, here are some resources to help 
+            you on your journey. 
+        </p>
+        
+        <div class="links">
+            
+            <!-- This <a> block is one link.  Copy and paste all 6 lines to create another link. -->
+            <a class="block" href="https://lpsonline.sas.upenn.edu/features/mastering-your-schedule-effective-time-management-strategies-success" target="_blank">
+                <article>
+                    <h3>Mastering your schedule: effective time management strategies for success</h3>
+                    <p>This article provides an overview of proven time management strategies that can help you start using your time to the fullest.</p>
+                </article>
+            </a>
+            
+            <a class="block" href="https://www.geeksforgeeks.org/blogs/time-management-for-coders/" target="_blank">
+                <article>
+                    <h3>Time Management for Coders: Strategies to Beat Procrastination</h3>
+                    <p>This article will show you the importance of time management and how coders feel when developing any project. </p>
+                </article>
+            </a>
+            
+            <a class="block" href="https://dev.to/zhaluza/time-management-for-self-taught-coders-1o18">
+                <article>
+                    <h3>Time Management for Self-taught Coders</h3>
+                    <p>This article shares time manangement strategies used in Zac Haluza's self-taught journey. </p>
+                </article>
+            </a>
+        </div>
+            
+        <!-- footer [PLACEHOLDER] [ADDED IN UNIT 3] -->
+         <div class="footer">
+            <a href="">Learn More</a>
+            <a href="">Connect</a>
+         </div>
+        <!-- script [PLACEHOLDER] [ADDED IN UNIT 5] -->
+
+         <script src="script.js"></script>
+    </body>
+</html>
